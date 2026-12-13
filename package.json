@@ -1,0 +1,32 @@
+{
+  "name": "app",
+  "version": "1.0.0",
+  "description": "",
+  "main": "open.js",
+  "bin": "open.js",
+  "scripts": {
+    "build": "pkg .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@hotk/core": "^0.0.7",
+    "robotjs": "^0.9.1"
+  },
+  "devDependencies": {
+    "@yao-pkg/pkg": "^6.26.1"
+  },
+  "pkg": {
+    "targets": [
+      "node24-win-x64"
+    ],
+    "outputPath": "dist",
+    "assets": [
+      "node_modules/@hotk/core/**/*",
+      "node_modules/robotjs/**/*"
+    ]
+  }
+}
